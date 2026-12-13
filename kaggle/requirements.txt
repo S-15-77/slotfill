@@ -1,0 +1,5 @@
+vllm
+peft
+bitsandbytes
+accelerate
+requests
