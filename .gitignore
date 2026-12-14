@@ -1,3 +1,4 @@
 code.txt
 .env
 data/
+__pycache__/

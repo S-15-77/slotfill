@@ -18,6 +18,7 @@ Source labels are DocILE's human annotations. No model output is used as a label
 2. Correct a value only if the document shows something different. Copy text as printed.
 3. Leave the field empty if the invoice doesn't show it. Never calculate a value.
 4. If two printed values are both reasonable, enter both, separated by ||.
+   If a name label joins a person, station or brand to a company, keep it and add the company name alone.
 5. Give a reason for every change.
 
 No model has been run on the test set when this check happens.
